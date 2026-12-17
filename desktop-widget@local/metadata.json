@@ -1,0 +1,7 @@
+{
+  "uuid": "desktop-widget@local",
+  "name": "桌面仪表盘",
+  "description": "桌面挂件：CPU、内存、磁盘、日期时间、日程与便签",
+  "shell-version": ["50"],
+  "version": 2
+}

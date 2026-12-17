@@ -1,0 +1,120 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later */
+
+.dw-root {
+    min-width: 300px;
+    max-width: 300px;
+    padding: 16px;
+    spacing: 10px;
+    border-radius: 18px;
+    background-color: rgba(16, 22, 32, 0.88);
+    border: 1px solid rgba(255, 255, 255, 0.10);
+    color: #eef4fb;
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+}
+
+.dw-time {
+    font-size: 34px;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+.dw-date {
+    font-size: 12px;
+    color: #9fb3c8;
+}
+
+.dw-divider {
+    background-color: rgba(255, 255, 255, 0.10);
+}
+
+.dw-section {
+    spacing: 7px;
+}
+
+.dw-section-title {
+    font-size: 11px;
+    font-weight: 700;
+    color: #f6a27c;
+}
+
+.dw-metric {
+    spacing: 4px;
+}
+
+.dw-metric-head {
+    spacing: 8px;
+}
+
+.dw-metric-name {
+    font-size: 11px;
+    color: #c7d5e3;
+}
+
+.dw-metric-value {
+    font-size: 11px;
+    font-weight: 600;
+    color: #ffffff;
+}
+
+.dw-bar-bg {
+    background-color: rgba(255, 255, 255, 0.12);
+    border-radius: 3px;
+}
+
+.dw-bar-fill {
+    background-color: #f0783c;
+    border-radius: 3px;
+}
+
+.dw-bar-fill.warn {
+    background-color: #f0b429;
+}
+
+.dw-bar-fill.crit {
+    background-color: #e5484d;
+}
+
+.dw-schedule-item {
+    font-size: 11px;
+    color: #dbe7f3;
+}
+
+.dw-notes-head {
+    spacing: 8px;
+}
+
+.dw-mini-btn {
+    font-size: 10px;
+    color: #ffe1d2;
+    padding: 2px 10px;
+    border-radius: 8px;
+    background-color: rgba(240, 120, 60, 0.22);
+}
+
+.dw-mini-btn:hover {
+    background-color: rgba(240, 120, 60, 0.40);
+}
+
+.dw-mini-btn:focus {
+    background-color: rgba(240, 120, 60, 0.40);
+}
+
+.dw-note {
+    background-color: rgba(255, 255, 255, 0.07);
+    border-radius: 10px;
+    padding: 9px;
+    text-align: left;
+}
+
+.dw-note:hover {
+    background-color: rgba(255, 255, 255, 0.13);
+}
+
+.dw-note:focus {
+    background-color: rgba(255, 255, 255, 0.13);
+}
+
+.dw-note-text {
+    font-size: 11px;
+    color: #e9f0f7;
+}
