@@ -1,11 +1,24 @@
 # 桌面仪表盘（GNOME Shell 50 扩展）
 
-为 Ubuntu 26.04 LTS（GNOME Shell 50.1，Wayland）原生开发的桌面挂件，贴在桌面层：
+![桌面仪表盘截图](docs/images/desktop-widget.png)
+
+一个原生 GNOME Shell 桌面挂件：把**时钟、系统状态、日程和便签**直接放在桌面层。
+它不会常驻任务栏，也不会抢占焦点；打开普通应用窗口时会自动让位。
+
+## 功能亮点
 
 - **时钟**：当前时间、日期与星期
 - **系统状态**：CPU、内存、根分区磁盘占用（进度条 + 数值）
-- **日程**：读取 `.ics` 日历，显示今天剩余及未来几天的安排
+- **日程**：读取 `.ics` 日历，显示今天剩余及未来几天的安排，支持新建、编辑、删除与重复日程
 - **便签**：桌面即时便签，点击即可用系统默认文本编辑器修改，保存后挂件自动刷新
+- **原生轻量**：GJS/ESM 编写，无 Electron、无后台常驻服务，数据全部保存在本地
+- **可定制**：拖动定位、四角停靠、隐藏区块、调整刷新间隔、切换日程来源
+
+<p align="center">
+  <img src="docs/images/desktop-widget-closeup.png" width="406" alt="桌面挂件细节">
+</p>
+
+> 截图中的日程和便签为演示数据。
 
 扩展 UUID：`desktop-widget@local`，使用 ESM/GJS 编写。
 
@@ -13,9 +26,23 @@
 > 其他 Ubuntu / GNOME Shell 版本未验证。日程编辑窗口需要 GTK4、libadwaita 与 Python GI
 > （Ubuntu GNOME 桌面默认已安装）。
 
+## 下载
+
+- [下载最新版本（.zip 安装包）](https://github.com/Goodluckcat/desktop-widget/releases/latest)
+- 或者克隆仓库后运行 `./install.sh`（见下文）
+
+使用发布包安装：
+
+```bash
+gnome-extensions install --force desktop-widget@local.shell-extension.zip
+# 注销并重新登录后启用（或运行下一行）
+gnome-extensions enable desktop-widget@local
+```
+
 ## 安装与启用
 
 ```bash
+git clone https://github.com/Goodluckcat/desktop-widget.git
 cd desktop-widget
 ./install.sh
 ```
@@ -167,6 +194,8 @@ desktop-widget/
 ├── install.sh
 ├── uninstall.sh
 ├── README.md
+├── docs/
+│   └── images/             # README 截图
 └── desktop-widget@local/
     ├── metadata.json      # 扩展元信息（UUID、shell-version: ["50"]）
     ├── extension.js       # 主实现：指标、时钟、日程、便签、拖动、堆叠、监听
